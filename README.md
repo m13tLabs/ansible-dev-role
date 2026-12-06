@@ -6,10 +6,7 @@
 
 Generic Linux/macOS developer workstation base setup. This role only contains
 mechanics that behave identically on Linux and macOS - it has no
-platform-specific tasks. It's the shared foundation used by
-[mac-base](https://gitlab.m13t.de/infrastructure/mac-base), which layers
-macOS-only setup (Homebrew casks, `Terminal.app`, `.osx` defaults, etc.) on
-top of it.
+platform-specific tasks. It's the shared foundation used by me for setting up linux and mac machines.
 
 ## What it does
 
