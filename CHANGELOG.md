@@ -1,4 +1,19 @@
 
+## [1.0.1](https://github.com/m13tLabs/ansible-dev-role/compare/v1.0.0...v1.0.1) (2026-12-06)
+
+### Dependency Updates
+
+* **deps:** Update dependency m13tlabs.nvm to v1.2.0 ([5baaa9c](https://github.com/m13tLabs/ansible-dev-role/commit/5baaa9cdbe40f7fdea4d22e40d09351a68236adc))
+
+
+
+### Documentation
+
+* Update README ([608977b](https://github.com/m13tLabs/ansible-dev-role/commit/608977b1776c3e894df47fc459c8a343e135da61))
+
+
+
+
 ## [1.0.0](https://github.com/m13tLabs/ansible-dev-role/compare/v0.2.0...v1.0.0) (2026-10-14)
 
 ### Bug Fixes
