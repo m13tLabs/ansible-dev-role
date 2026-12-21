@@ -44,6 +44,7 @@ The following variables can be configured for this role:
 |----------|------|----------|---------|------------------------|
 | `dev_base_manage_python` | `bool` | No | `true` | Base directory path (enabled by default) |
 | `downloads` | `str` | No | `"~/Downloads/"` | Configuration value for downloads |
+| `github_token` 🔒 | `raw` | No | N/A | Authentication token |
 
 ### `dev_base_manage_python`<a id="variable-dev_base_manage_python"></a>
 
@@ -66,6 +67,18 @@ Configuration value for downloads
 - **Type**: `str`
 - **Required**: No
 - **Default**: `"~/Downloads/"`
+
+
+
+### `github_token`<a id="variable-github_token"></a>
+
+[*⇑ Back to ToC ⇑*](#toc)
+
+Authentication token
+
+- **Type**: `raw`
+- **Required**: No
+- **Sensitive**: Yes (`no_log`, values are masked in logs)
 
 
 
