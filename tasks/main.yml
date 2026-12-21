@@ -10,12 +10,27 @@
 # Tags on include_role/include_tasks only apply to the include task itself;
 # `apply.tags` passes them on to the included tasks, so `--tags nvm` etc.
 # actually run the included tasks instead of skipping them.
+#
+# When github_token is set it is exported as GITHUB_TOKEN/GH_TOKEN and as a
+# git http.extraheader for github.com, so git clones and token-aware tools
+# run by the included role are authenticated and avoid anonymous rate limits.
 - name: Setup nvm
   ansible.builtin.include_role:
     name: m13tlabs.nvm
     public: true
     apply:
       tags: [nodejs, nvm]
+      environment: "{{ dev_base_github_env }}"
+  vars:
+    dev_base_github_env: >-
+      {{ {
+        'GITHUB_TOKEN': github_token,
+        'GH_TOKEN': github_token,
+        'GIT_CONFIG_COUNT': '1',
+        'GIT_CONFIG_KEY_0': 'http.https://github.com/.extraheader',
+        'GIT_CONFIG_VALUE_0': 'Authorization: Basic ' ~ (('x-access-token:' ~ github_token) | b64encode)
+      } if (github_token | default('') | length > 0) else {} }}
+  no_log: "{{ (github_token | default('') | length) > 0 }}"
   tags:
     - nodejs
     - nvm

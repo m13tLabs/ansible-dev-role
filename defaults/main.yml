@@ -13,3 +13,13 @@ downloads: ~/Downloads/
 # - Required: No
 # - Default: true
 dev_base_manage_python: true
+
+# GitHub token used to authenticate downloads from GitHub (e.g. the nvm
+# install) so they don't hit the anonymous rate limit. Defaults to the
+# GITHUB_TOKEN environment variable of the controller; empty means
+# unauthenticated.
+#
+# - Type: str
+# - Required: No
+# - Default: $GITHUB_TOKEN or ""
+github_token: "{{ lookup('ansible.builtin.env', 'GITHUB_TOKEN') }}"

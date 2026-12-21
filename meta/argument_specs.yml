@@ -8,6 +8,11 @@ argument_specs:
         type: bool
         default: true
         version_added: 1.0.0
+      github_token:
+        description: GitHub token used to authenticate downloads (avoids rate limits)
+        type: str
+        default: $GITHUB_TOKEN or ""
+        version_added: 1.1.0
       downloads:
         description: Configuration value for downloads
         type: str

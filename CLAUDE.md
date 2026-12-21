@@ -29,6 +29,7 @@ molecule/default/   # molecule test scenario
 | Variable | Default | Description |
 | --- | --- | --- |
 | `downloads` | `~/Downloads/` | Directory ensured to exist. |
+| `github_token` | `$GITHUB_TOKEN` | Authenticates GitHub downloads (nvm) to avoid rate limits; empty = anonymous. |
 | `dev_base_manage_python` | `true` | Set to `false` on hosts without Homebrew (e.g. plain Linux, CI containers). |
 
 `m13tlabs.nvm`'s own variables (`nvm_user`, `nvm_group`, `nvm_working_path`,
