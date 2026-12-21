@@ -1,4 +1,19 @@
 
+## [1.1.0](https://github.com/m13tLabs/ansible-dev-role/compare/v1.0.1...v1.1.0) (2026-12-21)
+
+### Documentation
+
+* Auto-Generate README ([b63f990](https://github.com/m13tLabs/ansible-dev-role/commit/b63f9901e4bad1ed413d703dfa6903c7ed2cf871))
+
+
+
+### Features
+
+* Respect github token for rate-limiting ([5c298f8](https://github.com/m13tLabs/ansible-dev-role/commit/5c298f82d2ebd64ee7e0ad0805edc2092dcdbd96))
+
+
+
+
 ## [1.0.1](https://github.com/m13tLabs/ansible-dev-role/compare/v1.0.0...v1.0.1) (2026-12-06)
 
 ### Dependency Updates
